@@ -494,7 +494,7 @@ genre_text_types = {
     ]
 }
 
-mapped_genres_dict = {
+genre_mapping = {
     'QA': 'QA',
     'academic': 'academic',
     'administrative': 'administrative',

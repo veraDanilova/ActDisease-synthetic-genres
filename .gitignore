@@ -14,8 +14,13 @@ data_qwen3_embs_v4.parquet
 data_qwen3_embs_v5.parquet
 all_data_time+BERTtopic.parquet
 all_data+BERTtopic.parquet
+BERTScore.parquet
 
 BERTSCORE/
+
+TM_541_all_data.csv
+TM_541_time_topics.csv
+synthetic.sh
 
 GENERATED_DATA_v0
 GENERATED_DATA_v1
@@ -23,3 +28,4 @@ GENERATED_DATA_v2
 GENERATED_DATA_v3
 GENERATED_DATA_v4
 GENERATED_DATA_v5
+
